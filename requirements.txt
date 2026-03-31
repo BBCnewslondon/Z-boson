@@ -1,0 +1,7 @@
+uproot
+numpy
+matplotlib
+hist
+vector
+scipy
+awkward
